@@ -1,0 +1,18 @@
+培训签到与证书发放系统
+Copyright (c) 2024
+
+This project is provided as a generated local project sample.
+It may include open source dependencies declared in package manifests, lockfiles, or requirements files in this repository.
+
+Detected third-party technologies and libraries include:
+- Vue
+- Vite
+- Naive UI
+- Pinia
+- FastAPI
+- SQLAlchemy
+- Pydantic
+- Uvicorn
+
+Third-party components remain subject to their own license terms.
+This project source code is licensed under the MIT License. See the LICENSE file for details.
